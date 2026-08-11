@@ -121,6 +121,12 @@ export interface HabitsPluginSettings {
 	 * card. Off by default.
 	 */
 	groupsEnabled: boolean;
+	/**
+	 * Group the rows of `habits-table` blocks by habit group, with a
+	 * heading row per group. When false the table is one flat list,
+	 * ordered by planned time. On by default.
+	 */
+	tableGrouping: boolean;
 	/** Shared group styling (colour, icon), keyed by group name. */
 	groups: Record<string, GroupStyle>;
 	/**
@@ -162,6 +168,7 @@ export const DEFAULT_SETTINGS: HabitsPluginSettings = {
 	manualOrder: [],
 	statusOrdering: true,
 	groupsEnabled: false,
+	tableGrouping: true,
 	groups: {},
 	groupOrder: [],
 	mobileCardsPerView: 2,
@@ -367,6 +374,7 @@ export class HabitsSettingTab extends PluginSettingTab {
 								color: t("Color"),
 								startDate: t("Start date"),
 								lastLogged: t("Last logged"),
+								time: t("Planned time"),
 								group: t("Group"),
 								manual: t("Manual"),
 							},
@@ -421,6 +429,17 @@ export class HabitsSettingTab extends PluginSettingTab {
 							type: "toggle",
 							key: "groupsEnabled",
 							defaultValue: DEFAULT_SETTINGS.groupsEnabled,
+						},
+					},
+					{
+						name: t("Group the habits table"),
+						desc: t(
+							"Group the rows of habits-table blocks by habit group, with a heading row per group. Turn off for one flat list ordered by planned time.",
+						),
+						control: {
+							type: "toggle",
+							key: "tableGrouping",
+							defaultValue: DEFAULT_SETTINGS.tableGrouping,
 						},
 					},
 					{
@@ -567,6 +586,7 @@ export class HabitsSettingTab extends PluginSettingTab {
 					"color",
 					"startDate",
 					"lastLogged",
+					"time",
 					"group",
 					"manual",
 				].includes(trimmed)
@@ -956,6 +976,7 @@ export class HabitsSettingTab extends PluginSettingTab {
 					.addOption("color", t("Color"))
 					.addOption("startDate", t("Start date"))
 					.addOption("lastLogged", t("Last logged"))
+					.addOption("time", t("Planned time"))
 					.addOption("group", t("Group"))
 					.addOption("manual", t("Manual"))
 					.setValue(this.plugin.settings.sortMode)
@@ -965,6 +986,7 @@ export class HabitsSettingTab extends PluginSettingTab {
 							"color",
 							"startDate",
 							"lastLogged",
+							"time",
 							"group",
 							"manual",
 						].includes(value)

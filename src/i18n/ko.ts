@@ -4,6 +4,7 @@ export const ko: Record<string, string> = {
 	"Create habit": "습관 만들기",
 	"Insert dashboard": "대시보드 삽입",
 	"Insert habit metrics": "습관 지표 삽입",
+	"Insert habits table": "습관 표 삽입",
 	"Open panel": "패널 열기",
 	"Open habits panel": "습관 패널 열기",
 	Habits: "습관",
@@ -26,6 +27,7 @@ export const ko: Record<string, string> = {
 	"Name (A–Z)": "이름(A–Z)",
 	Color: "색상",
 	"Last logged": "마지막 기록",
+	"Planned time": "예정 시간",
 	Manual: "수동",
 	"Manual order": "수동 순서",
 	"Drag the cards into the order you want. New habits join the end of the list.":
@@ -58,6 +60,9 @@ export const ko: Record<string, string> = {
 	"Group order": "그룹 순서",
 	"Drag the groups into the order you want. Sections follow the same order.":
 		"그룹을 원하는 순서로 드래그하세요. 섹션도 같은 순서를 따릅니다.",
+	"Group the habits table": "습관 표 그룹화",
+	"Group the rows of habits-table blocks by habit group, with a heading row per group. Turn off for one flat list ordered by planned time.":
+		"habits-table 블록의 행을 습관 그룹별로 묶고 그룹마다 머리글 행을 표시합니다. 끄면 예정 시간순의 단일 목록이 됩니다.",
 	"Manage groups": "그룹 관리",
 	"See every habit by group and drag cards between groups.":
 		"그룹별로 습관을 보고 카드를 그룹 간에 드래그하세요.",
@@ -331,6 +336,13 @@ export const ko: Record<string, string> = {
 	Frequency: "주기",
 	Daily: "매일",
 	"Days of week": "요일",
+	Habit: "습관",
+	Schedule: "일정",
+	"Time of day": "시간",
+	"Optional times this habit is planned for — once or several times a day. Shown on the habit's card.":
+		"이 습관을 실행할 예정 시간(선택) — 하루 한 번 또는 여러 번. 습관 카드에 표시됩니다.",
+	"Add time": "시간 추가",
+	"Remove time": "시간 제거",
 	"Every N days": "N일마다",
 	"Repeat every": "반복 주기",
 	"Day of month": "날짜(일)",

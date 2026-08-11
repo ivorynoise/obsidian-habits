@@ -37,6 +37,7 @@ export type GoalDirection = "min" | "max";
  * - `color`: by accent colour hue, so similar colours sit together.
  * - `startDate`: oldest habit first — the order habits were created in.
  * - `lastLogged`: most recently logged first.
+ * - `time`: by first planned time — the day's timeline; untimed habits last.
  * - `group`: by group, following the arranged group order.
  * - `manual`: the order the user arranged in settings.
  */
@@ -45,6 +46,7 @@ export type HabitSortMode =
 	| "color"
 	| "startDate"
 	| "lastLogged"
+	| "time"
 	| "group"
 	| "manual";
 
@@ -112,6 +114,16 @@ export interface HabitDefinition {
 	 */
 	intervalDays: number;
 	/**
+	 * Optional times of day the habit is planned for, as 24-hour `HH:mm`
+	 * strings, sorted and without duplicates — one entry for a once-a-day
+	 * plan, several for e.g. twice-daily medication. Purely informational:
+	 * they are shown alongside the schedule on the habit's card and never
+	 * affect when the habit is due. Stored in frontmatter as a scalar
+	 * `time` when there is one, or a `times` list when there are several.
+	 * Empty means no planned time.
+	 */
+	times: string[];
+	/**
 	 * Daily target. For `repetition` this is a count; for `timed` it is a
 	 * number of minutes. Ignored for `binary`.
 	 */
@@ -174,6 +186,7 @@ export interface NewHabitOptions {
 	weekdays: number[];
 	monthDay: number;
 	intervalDays: number;
+	times: string[];
 	target: number;
 	unit: string;
 	weeklyTarget: number;

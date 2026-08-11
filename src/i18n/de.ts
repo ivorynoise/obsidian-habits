@@ -4,6 +4,7 @@ export const de: Record<string, string> = {
 	"Create habit": "Gewohnheit erstellen",
 	"Insert dashboard": "Dashboard einfügen",
 	"Insert habit metrics": "Gewohnheits-Metriken einfügen",
+	"Insert habits table": "Gewohnheitstabelle einfügen",
 	"Open panel": "Seitenleiste öffnen",
 	"Open habits panel": "Gewohnheiten-Seitenleiste öffnen",
 	Habits: "Gewohnheiten",
@@ -26,6 +27,7 @@ export const de: Record<string, string> = {
 	"Name (A–Z)": "Name (A–Z)",
 	Color: "Farbe",
 	"Last logged": "Zuletzt protokolliert",
+	"Planned time": "Geplante Uhrzeit",
 	Manual: "Manuell",
 	"Manual order": "Manuelle Reihenfolge",
 	"Drag the cards into the order you want. New habits join the end of the list.":
@@ -59,6 +61,9 @@ export const de: Record<string, string> = {
 	"Group order": "Gruppenreihenfolge",
 	"Drag the groups into the order you want. Sections follow the same order.":
 		"Ziehe die Gruppen in die gewünschte Reihenfolge. Abschnitte folgen derselben Reihenfolge.",
+	"Group the habits table": "Gewohnheitstabelle gruppieren",
+	"Group the rows of habits-table blocks by habit group, with a heading row per group. Turn off for one flat list ordered by planned time.":
+		"Gruppiert die Zeilen von habits-table-Blöcken nach Gewohnheitsgruppe, mit einer Überschriftszeile pro Gruppe. Ausschalten für eine flache Liste, sortiert nach geplanter Uhrzeit.",
 	"Manage groups": "Gruppen verwalten",
 	"See every habit by group and drag cards between groups.":
 		"Zeigt alle Gewohnheiten nach Gruppe und erlaubt das Ziehen von Karten zwischen Gruppen.",
@@ -334,6 +339,13 @@ export const de: Record<string, string> = {
 	Frequency: "Häufigkeit",
 	Daily: "Täglich",
 	"Days of week": "Wochentage",
+	Habit: "Gewohnheit",
+	Schedule: "Zeitplan",
+	"Time of day": "Uhrzeit",
+	"Optional times this habit is planned for — once or several times a day. Shown on the habit's card.":
+		"Optionale Uhrzeiten, zu denen diese Gewohnheit geplant ist — einmal oder mehrmals täglich. Werden auf der Karte der Gewohnheit angezeigt.",
+	"Add time": "Uhrzeit hinzufügen",
+	"Remove time": "Uhrzeit entfernen",
 	"Every N days": "Alle N Tage",
 	"Repeat every": "Wiederholen alle",
 	"Day of month": "Tag des Monats",

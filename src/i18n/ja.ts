@@ -4,6 +4,7 @@ export const ja: Record<string, string> = {
 	"Create habit": "習慣を作成",
 	"Insert dashboard": "ダッシュボードを挿入",
 	"Insert habit metrics": "習慣メトリクスを挿入",
+	"Insert habits table": "習慣テーブルを挿入",
 	"Open panel": "パネルを開く",
 	"Open habits panel": "習慣パネルを開く",
 	Habits: "習慣",
@@ -26,6 +27,7 @@ export const ja: Record<string, string> = {
 	"Name (A–Z)": "名前(A–Z)",
 	Color: "色",
 	"Last logged": "最終記録",
+	"Planned time": "予定時刻",
 	Manual: "手動",
 	"Manual order": "手動の順序",
 	"Drag the cards into the order you want. New habits join the end of the list.":
@@ -58,6 +60,9 @@ export const ja: Record<string, string> = {
 	"Group order": "グループの順序",
 	"Drag the groups into the order you want. Sections follow the same order.":
 		"グループを好きな順序にドラッグします。セクションも同じ順序に従います。",
+	"Group the habits table": "習慣テーブルをグループ化",
+	"Group the rows of habits-table blocks by habit group, with a heading row per group. Turn off for one flat list ordered by planned time.":
+		"habits-table ブロックの行を習慣のグループごとにまとめ、グループごとに見出し行を表示します。オフにすると予定時刻順のフラットなリストになります。",
 	"Manage groups": "グループを管理",
 	"See every habit by group and drag cards between groups.":
 		"グループごとに習慣を確認し、カードをグループ間でドラッグできます。",
@@ -331,6 +336,13 @@ export const ja: Record<string, string> = {
 	Frequency: "頻度",
 	Daily: "毎日",
 	"Days of week": "曜日",
+	Habit: "習慣",
+	Schedule: "スケジュール",
+	"Time of day": "時刻",
+	"Optional times this habit is planned for — once or several times a day. Shown on the habit's card.":
+		"この習慣を行う予定時刻（任意）。1日1回または複数回。習慣のカードに表示されます。",
+	"Add time": "時刻を追加",
+	"Remove time": "時刻を削除",
 	"Every N days": "N日ごと",
 	"Repeat every": "繰り返し間隔",
 	"Day of month": "日にち",

@@ -4,6 +4,7 @@ export const es: Record<string, string> = {
 	"Create habit": "Crear hábito",
 	"Insert dashboard": "Insertar panel de hábitos",
 	"Insert habit metrics": "Insertar métricas de hábito",
+	"Insert habits table": "Insertar tabla de hábitos",
 	"Open panel": "Abrir panel",
 	"Open habits panel": "Abrir el panel de hábitos",
 	Habits: "Hábitos",
@@ -26,6 +27,7 @@ export const es: Record<string, string> = {
 	"Name (A–Z)": "Nombre (A–Z)",
 	Color: "Color",
 	"Last logged": "Último registro",
+	"Planned time": "Hora prevista",
 	Manual: "Manual",
 	"Manual order": "Orden manual",
 	"Drag the cards into the order you want. New habits join the end of the list.":
@@ -60,6 +62,9 @@ export const es: Record<string, string> = {
 	"Group order": "Orden de los grupos",
 	"Drag the groups into the order you want. Sections follow the same order.":
 		"Arrastra los grupos en el orden que quieras. Las secciones siguen el mismo orden.",
+	"Group the habits table": "Agrupar la tabla de hábitos",
+	"Group the rows of habits-table blocks by habit group, with a heading row per group. Turn off for one flat list ordered by planned time.":
+		"Agrupa las filas de los bloques habits-table por grupo de hábito, con una fila de encabezado por grupo. Desactívalo para una sola lista plana ordenada por hora prevista.",
 	"Manage groups": "Gestionar grupos",
 	"See every habit by group and drag cards between groups.":
 		"Ve todos los hábitos por grupo y arrastra tarjetas entre grupos.",
@@ -333,6 +338,13 @@ export const es: Record<string, string> = {
 	Frequency: "Frecuencia",
 	Daily: "Diario",
 	"Days of week": "Días de la semana",
+	Habit: "Hábito",
+	Schedule: "Programación",
+	"Time of day": "Hora del día",
+	"Optional times this habit is planned for — once or several times a day. Shown on the habit's card.":
+		"Horas opcionales previstas para este hábito — una o varias veces al día. Se muestran en la tarjeta del hábito.",
+	"Add time": "Añadir hora",
+	"Remove time": "Quitar hora",
 	"Every N days": "Cada N días",
 	"Repeat every": "Repetir cada",
 	"Day of month": "Día del mes",

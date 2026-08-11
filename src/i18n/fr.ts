@@ -4,6 +4,7 @@ export const fr: Record<string, string> = {
 	"Create habit": "Créer une habitude",
 	"Insert dashboard": "Insérer le tableau de bord",
 	"Insert habit metrics": "Insérer les métriques d'habitude",
+	"Insert habits table": "Insérer le tableau des habitudes",
 	"Open panel": "Ouvrir le panneau",
 	"Open habits panel": "Ouvrir le panneau des habitudes",
 	Habits: "Habitudes",
@@ -26,6 +27,7 @@ export const fr: Record<string, string> = {
 	"Name (A–Z)": "Nom (A–Z)",
 	Color: "Couleur",
 	"Last logged": "Dernier enregistrement",
+	"Planned time": "Heure prévue",
 	Manual: "Manuel",
 	"Manual order": "Ordre manuel",
 	"Drag the cards into the order you want. New habits join the end of the list.":
@@ -60,6 +62,9 @@ export const fr: Record<string, string> = {
 	"Group order": "Ordre des groupes",
 	"Drag the groups into the order you want. Sections follow the same order.":
 		"Faites glisser les groupes dans l'ordre souhaité. Les sections suivent le même ordre.",
+	"Group the habits table": "Grouper le tableau des habitudes",
+	"Group the rows of habits-table blocks by habit group, with a heading row per group. Turn off for one flat list ordered by planned time.":
+		"Groupe les lignes des blocs habits-table par groupe d'habitude, avec une ligne d'en-tête par groupe. Désactivez pour une seule liste plate triée par heure prévue.",
 	"Manage groups": "Gérer les groupes",
 	"See every habit by group and drag cards between groups.":
 		"Voyez chaque habitude par groupe et faites glisser les cartes entre les groupes.",
@@ -333,6 +338,13 @@ export const fr: Record<string, string> = {
 	Frequency: "Fréquence",
 	Daily: "Quotidien",
 	"Days of week": "Jours de la semaine",
+	Habit: "Habitude",
+	Schedule: "Programme",
+	"Time of day": "Heure de la journée",
+	"Optional times this habit is planned for — once or several times a day. Shown on the habit's card.":
+		"Heures facultatives prévues pour cette habitude — une ou plusieurs fois par jour. Affichées sur la carte de l'habitude.",
+	"Add time": "Ajouter une heure",
+	"Remove time": "Supprimer l'heure",
 	"Every N days": "Tous les N jours",
 	"Repeat every": "Répéter tous les",
 	"Day of month": "Jour du mois",

@@ -4,6 +4,7 @@ export const zh: Record<string, string> = {
 	"Create habit": "创建习惯",
 	"Insert dashboard": "插入习惯面板",
 	"Insert habit metrics": "插入习惯指标",
+	"Insert habits table": "插入习惯表格",
 	"Open panel": "打开侧边栏面板",
 	"Open habits panel": "打开习惯侧边栏",
 	Habits: "习惯",
@@ -26,6 +27,7 @@ export const zh: Record<string, string> = {
 	"Name (A–Z)": "名称(A–Z)",
 	Color: "颜色",
 	"Last logged": "最近记录",
+	"Planned time": "计划时间",
 	Manual: "手动",
 	"Manual order": "手动排序",
 	"Drag the cards into the order you want. New habits join the end of the list.":
@@ -57,6 +59,9 @@ export const zh: Record<string, string> = {
 	"Group order": "分组顺序",
 	"Drag the groups into the order you want. Sections follow the same order.":
 		"拖动分组以调整顺序。分区遵循相同顺序。",
+	"Group the habits table": "按分组显示习惯表格",
+	"Group the rows of habits-table blocks by habit group, with a heading row per group. Turn off for one flat list ordered by planned time.":
+		"将 habits-table 块的行按习惯分组显示，每组一个标题行。关闭后为按计划时间排序的单一列表。",
 	"Manage groups": "管理分组",
 	"See every habit by group and drag cards between groups.":
 		"按分组查看所有习惯,并在分组间拖动卡片。",
@@ -326,6 +331,13 @@ export const zh: Record<string, string> = {
 	Frequency: "频率",
 	Daily: "每天",
 	"Days of week": "星期几",
+	Habit: "习惯",
+	Schedule: "计划",
+	"Time of day": "时间",
+	"Optional times this habit is planned for — once or several times a day. Shown on the habit's card.":
+		"此习惯计划进行的时间（可选）——每天一次或多次。显示在习惯卡片上。",
+	"Add time": "添加时间",
+	"Remove time": "移除时间",
 	"Every N days": "每 N 天",
 	"Repeat every": "重复间隔",
 	"Day of month": "每月日期",

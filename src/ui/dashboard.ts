@@ -30,9 +30,11 @@ import {
 import { applyHabitIcon } from "./icon-suggest-modal";
 import {
 	addDays,
+	formatTimeOfDay,
 	friendlyDateLabel,
 	fromDateKey,
 	groupHabits,
+	habitScheduleLabel,
 	habitAccent,
 	parseNoteDate,
 	registerLongPress,
@@ -876,38 +878,18 @@ export class HabitsDashboard extends MarkdownRenderChild {
 		});
 	}
 
-	/** A short "due" descriptor for non-daily cards; empty for daily. */
+	/**
+	 * The card's schedule line: the due descriptor for non-daily habits,
+	 * the planned time when one is set, or both joined with a dot. Empty
+	 * for a daily habit with no time, which keeps the original layout.
+	 */
 	private frequencyLabel(habit: HabitDefinition): string {
-		if (habit.frequency === "weekly") {
-			if (habit.weekdays.length === 1) {
-				return t("Every {day}", {
-					day: this.weekdayName(habit.weekdays[0], "long"),
-				});
-			}
-			// Monday-first reads as a week plan ("Mon, Wed, Fri") whatever
-			// the underlying Sunday-based getDay values are.
-			const days = [...habit.weekdays]
-				.sort((a, b) => ((a + 6) % 7) - ((b + 6) % 7))
-				.map((day) => this.weekdayName(day, "short"))
-				.join(", ");
-			return t("Every {day}", { day: days });
+		const schedule = habitScheduleLabel(habit);
+		const time = habit.times.map(formatTimeOfDay).join(", ");
+		if (schedule && time) {
+			return `${schedule} · ${time}`;
 		}
-		if (habit.frequency === "monthly") {
-			return t("Monthly · day {day}", { day: habit.monthDay });
-		}
-		if (habit.frequency === "interval") {
-			return habit.intervalDays === 2
-				? t("Every other day")
-				: t("Every {n} days", { n: habit.intervalDays });
-		}
-		return "";
-	}
-
-	/** Locale-aware weekday name for a `getDay` value (2024-01-07 = Sunday). */
-	private weekdayName(value: number, style: "long" | "short"): string {
-		return new Date(2024, 0, 7 + value).toLocaleDateString(undefined, {
-			weekday: style,
-		});
+		return schedule || time;
 	}
 
 	private currentValue(habit: HabitDefinition): number {
